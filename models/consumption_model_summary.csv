@@ -1,0 +1,73 @@
+Product,Model,MAE,RMSE,R2,MAPE,Is_Best
+ATF,Linear Regression,0.0,0.0,1.0,0.0,*
+ATF,Random Forest,31.669,35.002,-4.6116,4.706,
+ATF,Gradient Boosting,17.9029,21.1147,-1.0421,2.6582,
+ATF,XGBoost,25.2575,27.5566,-2.4782,3.7566,
+ATF,ARIMA,40.145,42.7778,-7.3819,5.9793,
+ATF,Holt-Winters,999.0,999.0,-999.0,999.0,
+Bitumen,Linear Regression,0.0,0.0,1.0,0.0,*
+Bitumen,Random Forest,124.2268,141.3583,0.5077,16.0662,
+Bitumen,Gradient Boosting,140.7521,156.2102,0.3988,19.3793,
+Bitumen,XGBoost,162.3795,177.0935,0.2273,22.2091,
+Bitumen,ARIMA,124.0133,131.9195,0.5712,18.938,
+Bitumen,Holt-Winters,999.0,999.0,-999.0,999.0,
+FO & LSHS,Linear Regression,0.0,0.0,1.0,0.0,*
+FO & LSHS,Random Forest,27.1523,38.3981,-0.0938,5.1562,
+FO & LSHS,Gradient Boosting,26.8433,38.3098,-0.0887,5.1011,
+FO & LSHS,XGBoost,29.1904,38.6649,-0.109,5.4645,
+FO & LSHS,ARIMA,72.4666,91.4311,-5.2015,13.5686,
+FO & LSHS,Holt-Winters,999.0,999.0,-999.0,999.0,
+HSD,Linear Regression,0.0,0.0,1.0,0.0,*
+HSD,Random Forest,493.8561,525.4358,0.1369,6.4223,
+HSD,Gradient Boosting,340.4383,395.5408,0.5109,4.3456,
+HSD,XGBoost,394.0426,476.4523,0.2903,4.9835,
+HSD,ARIMA,456.2221,509.3649,0.1889,6.1686,
+HSD,Holt-Winters,999.0,999.0,-999.0,999.0,
+LDO,Linear Regression,0.0,0.0,1.0,0.0,*
+LDO,Random Forest,11.3955,13.3885,-3.2635,15.8408,
+LDO,Gradient Boosting,13.8022,14.9277,-4.3002,19.5493,
+LDO,XGBoost,11.643,13.5226,-3.3494,16.2634,
+LDO,ARIMA,14.7896,16.2921,-5.3134,20.7674,
+LDO,Holt-Winters,999.0,999.0,-999.0,999.0,
+LPG,Linear Regression,0.0,0.0,1.0,0.0,*
+LPG,Random Forest,52.3834,73.6658,0.5139,2.2266,
+LPG,Gradient Boosting,57.0935,84.8843,0.3546,2.4176,
+LPG,XGBoost,59.1303,83.153,0.3806,2.4936,
+LPG,ARIMA,65.643,81.2887,0.4081,2.7886,
+LPG,Holt-Winters,999.0,999.0,-999.0,999.0,
+Lubricants & Greases,Linear Regression,0.0,0.0,1.0,0.0,*
+Lubricants & Greases,Random Forest,38.933,54.243,-0.0685,10.5471,
+Lubricants & Greases,Gradient Boosting,44.6514,60.6893,-0.3376,11.9543,
+Lubricants & Greases,XGBoost,46.3003,67.0637,-0.6333,11.9231,
+Lubricants & Greases,ARIMA,45.3797,52.6023,-0.0048,13.0002,
+Lubricants & Greases,Holt-Winters,999.0,999.0,-999.0,999.0,
+MS,Linear Regression,0.0,0.0,1.0,0.0,*
+MS,Random Forest,170.9522,207.8151,-1.0235,5.3653,
+MS,Gradient Boosting,173.3368,212.4107,-1.114,5.459,
+MS,XGBoost,221.9361,256.8153,-2.0903,7.0069,
+MS,ARIMA,299.8432,332.8813,-4.192,9.4944,
+MS,Holt-Winters,999.0,999.0,-999.0,999.0,
+Naphtha,Linear Regression,0.0,0.0,1.0,0.0,*
+Naphtha,Random Forest,71.3126,91.3849,-1.6977,6.1517,
+Naphtha,Gradient Boosting,50.5412,58.973,-0.1234,4.4577,
+Naphtha,XGBoost,86.0453,104.1638,-2.5049,7.4626,
+Naphtha,ARIMA,71.0907,88.6534,-1.5388,6.1451,
+Naphtha,Holt-Winters,999.0,999.0,-999.0,999.0,
+Others,Linear Regression,0.0,0.0,1.0,0.0,*
+Others,Random Forest,268.7026,354.3299,-0.0452,19.7143,
+Others,Gradient Boosting,288.6663,401.7886,-0.3439,20.3723,
+Others,XGBoost,300.5238,367.2836,-0.123,22.5166,
+Others,ARIMA,414.6663,457.5263,-0.7426,34.1877,
+Others,Holt-Winters,999.0,999.0,-999.0,999.0,
+Petroleum coke,Linear Regression,0.0,0.0,1.0,0.0,*
+Petroleum coke,Random Forest,257.3051,296.3465,-1.6469,14.4554,
+Petroleum coke,Gradient Boosting,260.444,313.9625,-1.971,14.564,
+Petroleum coke,XGBoost,279.4239,319.4898,-2.0765,15.7027,
+Petroleum coke,ARIMA,237.0529,268.978,-1.1806,13.4327,
+Petroleum coke,Holt-Winters,999.0,999.0,-999.0,999.0,
+SKO,Linear Regression,0.0,0.0,1.0,0.0,*
+SKO,Random Forest,9.9744,11.069,-0.4176,23.4646,
+SKO,Gradient Boosting,10.687,11.887,-0.6349,23.7035,
+SKO,XGBoost,9.6877,11.6846,-0.5797,22.027,
+SKO,ARIMA,60.1504,69.9852,-55.6702,129.467,
+SKO,Holt-Winters,999.0,999.0,-999.0,999.0,

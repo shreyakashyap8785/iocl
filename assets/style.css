@@ -1,0 +1,419 @@
+/* ═══════════════════════════════════════════════════════════
+   Indian Oil Corporation Limited (IOCL) Corporate Dashboard
+   High-Contrast Bold Black Text & Saffron Accent
+   ═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --iocl-saffron: #FF6600;
+    --iocl-saffron-dark: #D95300;
+    --iocl-saffron-light: #FFF0E6;
+    --iocl-navy: #002B49;
+    --iocl-navy-light: #0A3D62;
+    --bg-main: #F4F6F9;
+    --bg-card: #FFFFFF;
+    --border-subtle: #E2E8F0;
+    --border-strong: #CBD5E1;
+    --text-black: #000000;
+    --text-dark: #0F172A;
+    --text-muted: #475569;
+    --radius-card: 16px;
+    --radius-sm: 10px;
+    --shadow-card: 0 4px 16px rgba(0, 43, 73, 0.06);
+    --shadow-hover: 0 10px 25px rgba(255, 102, 0, 0.18);
+}
+
+/* ── Footer hidden ─────────────────────────────────────────────────────── */
+footer {
+    visibility: hidden !important;
+    height: 0 !important;
+}
+
+/* ── Streamlit header — visible, transparent background ────────────────── */
+header[data-testid="stHeader"] {
+    background: transparent !important;
+    box-shadow: none !important;
+    border-bottom: none !important;
+}
+
+/* ── Main app layout ────────────────────────────────────────────────────── */
+.stApp {
+    background: var(--bg-main) !important;
+    font-family: 'Inter', sans-serif !important;
+    color: var(--text-black) !important;
+}
+
+.block-container {
+    padding-top: 1rem !important;
+    padding-bottom: 2rem !important;
+    max-width: 96% !important;
+}
+
+
+/* ── All Text Defaults to Bold Black ─────────────────────── */
+p, span, label, div, li, td, th {
+    color: var(--text-black) !important;
+    font-weight: 600;
+}
+
+/* ── Sidebar Redesign ─────────────────────────────────────────────────── */
+[data-testid="stSidebar"] {
+    background: #FFFFFF !important;
+    border-right: 3px solid var(--iocl-saffron) !important;
+    box-shadow: 4px 0 20px rgba(0, 43, 73, 0.08) !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown h1,
+[data-testid="stSidebar"] .stMarkdown h2,
+[data-testid="stSidebar"] .stMarkdown h3 {
+    color: var(--iocl-navy) !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 800 !important;
+}
+
+/* Sidebar Radio Navigation */
+[data-testid="stSidebar"] .stRadio label {
+    color: #000000 !important;
+    font-weight: 800 !important;
+    font-size: 0.95rem !important;
+    padding: 0.6rem 0.8rem !important;
+    border-radius: 10px !important;
+    transition: all 0.2s ease !important;
+    margin-bottom: 4px !important;
+}
+
+[data-testid="stSidebar"] .stRadio label:hover {
+    color: var(--iocl-saffron) !important;
+    background: var(--iocl-saffron-light) !important;
+}
+
+/* Selected Radio State */
+[data-testid="stSidebar"] [aria-checked="true"] + div label {
+    background: var(--iocl-saffron) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3) !important;
+}
+
+/* ── Typography & Headers ────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.02em !important;
+}
+
+h1 {
+    color: var(--iocl-navy) !important;
+    font-size: 2.2rem !important;
+    margin: 0 !important;
+}
+
+h2 {
+    color: var(--iocl-navy) !important;
+    font-size: 1.6rem !important;
+}
+
+h3 {
+    color: #000000 !important;
+    font-size: 1.3rem !important;
+    font-weight: 800 !important;
+    margin-bottom: 0.8rem !important;
+}
+
+/* ── IOCL Corporate Banner Header ────────────────────────── */
+.iocl-top-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFFFF;
+    border: 2px solid var(--border-subtle);
+    border-left: 6px solid var(--iocl-saffron);
+    border-radius: var(--radius-card);
+    padding: 1.2rem 2rem;
+    margin-bottom: 1.8rem;
+    box-shadow: var(--shadow-card);
+}
+
+.iocl-banner-title {
+    color: var(--iocl-navy);
+    font-family: 'Outfit', sans-serif;
+    font-weight: 900;
+    font-size: 1.9rem;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.iocl-banner-subtitle {
+    color: var(--iocl-saffron);
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 0.2rem;
+    margin-bottom: 0;
+}
+
+.iocl-badge {
+    background: var(--iocl-saffron-light);
+    color: var(--iocl-saffron-dark);
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 0.4rem 1rem;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 102, 0, 0.3);
+}
+
+/* ── Custom Metric Card Component ────────────────────────── */
+.kpi-card {
+    background: #FFFFFF;
+    border: 2px solid var(--border-subtle);
+    border-top: 5px solid var(--iocl-saffron);
+    border-radius: var(--radius-card);
+    padding: 1.2rem 1.4rem;
+    box-shadow: var(--shadow-card);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.kpi-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--iocl-saffron);
+}
+
+.kpi-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0.6rem;
+}
+
+.kpi-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: var(--iocl-saffron-light);
+    color: var(--iocl-saffron);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.kpi-title {
+    color: #000000 !important;
+    font-weight: 800 !important;
+    font-size: 0.92rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    line-height: 1.2;
+}
+
+.kpi-value {
+    color: var(--iocl-navy) !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 2.1rem !important;
+    line-height: 1.1;
+    margin-top: 0.2rem;
+}
+
+.kpi-sub {
+    color: var(--text-muted) !important;
+    font-weight: 700 !important;
+    font-size: 0.8rem !important;
+    margin-top: 0.4rem;
+}
+
+/* ── Selectboxes & Dropdown Menus Fix ─────────────────────── */
+.stSelectbox label,
+.stMultiSelect label,
+.stSlider label,
+.stNumberInput label {
+    color: #000000 !important;
+    font-weight: 800 !important;
+    font-size: 1.05rem !important;
+}
+
+.stSelectbox > div > div,
+.stMultiSelect > div > div,
+.stNumberInput input {
+    background: #FFFFFF !important;
+    border: 2px solid var(--border-strong) !important;
+    border-radius: var(--radius-sm) !important;
+    color: #000000 !important;
+    font-weight: 800 !important;
+    font-size: 1rem !important;
+}
+
+/* Fix BaseWeb Dropdown Menu (The dark popup list shown in user screenshot) */
+div[data-baseweb="popover"],
+div[data-baseweb="menu"],
+ul[role="listbox"],
+div[role="listbox"] {
+    background-color: #FFFFFF !important;
+    border: 2px solid #CBD5E1 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 30px rgba(0, 43, 73, 0.2) !important;
+}
+
+li[role="option"],
+div[role="option"],
+div[data-baseweb="menu"] * {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+    font-weight: 800 !important;
+    font-size: 0.95rem !important;
+}
+
+/* Highlighted item in dropdown */
+li[role="option"]:hover,
+li[role="option"][aria-selected="true"],
+div[role="option"]:hover,
+div[role="option"][aria-selected="true"] {
+    background-color: #FF6600 !important;
+    color: #FFFFFF !important;
+}
+
+li[role="option"]:hover *,
+li[role="option"][aria-selected="true"] *,
+div[role="option"]:hover *,
+div[role="option"][aria-selected="true"] * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Ensure selected text inside ALL selectboxes is ALWAYS bold black */
+div[data-testid="stSelectbox"] div[data-baseweb="select"],
+div[data-testid="stSelectbox"] div[data-baseweb="select"] *,
+div[data-testid="stSelectbox"] span,
+div[data-testid="stSelectbox"] input,
+div[data-testid="stSelectbox"] div,
+.stSelectbox div[data-baseweb="select"],
+.stSelectbox div[data-baseweb="select"] *,
+.stSelectbox div[data-baseweb="select"] span,
+.stSelectbox div[data-baseweb="select"] input,
+.stSelectbox div[data-baseweb="select"] div {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    font-weight: 800 !important;
+    font-size: 1.05rem !important;
+    opacity: 1 !important;
+}
+
+/* Multiselect selected tags */
+.stMultiSelect div[data-baseweb="select"] * {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    font-weight: 800 !important;
+}
+
+.stMultiSelect [data-baseweb="tag"] {
+    background-color: #FF6600 !important;
+    border-radius: 6px !important;
+}
+
+.stMultiSelect [data-baseweb="tag"] * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-weight: 800 !important;
+}
+
+/* ── Dataframes & Tables ───────────────────────────────────── */
+[data-testid="stDataFrame"] {
+    border: 2px solid var(--border-strong) !important;
+    border-radius: var(--radius-card) !important;
+    overflow: hidden !important;
+    box-shadow: var(--shadow-card) !important;
+    background: #FFFFFF !important;
+}
+
+[data-testid="stDataFrame"] th {
+    background: var(--iocl-navy) !important;
+    color: #FFFFFF !important;
+    font-weight: 800 !important;
+    font-size: 0.95rem !important;
+}
+
+[data-testid="stDataFrame"] td {
+    color: #000000 !important;
+    font-weight: 700 !important;
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.stButton > button {
+    background: linear-gradient(135deg, #FF6600, #E65100) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: var(--radius-sm) !important;
+    padding: 0.75rem 2.2rem !important;
+    font-weight: 800 !important;
+    font-family: 'Outfit', sans-serif !important;
+    letter-spacing: 0.04em !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 4px 14px rgba(255, 102, 0, 0.4) !important;
+    text-transform: uppercase !important;
+    font-size: 0.95rem !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 24px rgba(255, 102, 0, 0.6) !important;
+    background: linear-gradient(135deg, #D44400, #FF6600) !important;
+}
+
+/* ── Tabs ─────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px !important;
+    background: #E2E8F0 !important;
+    border-radius: var(--radius-card) !important;
+    padding: 6px !important;
+    border: 2px solid var(--border-strong) !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: var(--radius-sm) !important;
+    color: #000000 !important;
+    font-weight: 800 !important;
+    padding: 0.7rem 1.6rem !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 0.95rem !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: var(--iocl-saffron) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 14px rgba(255, 102, 0, 0.4) !important;
+}
+
+/* Force all Plotly Legend text and SVG text elements to ALWAYS be bold black */
+.js-plotly-plot .legendtext,
+.js-plotly-plot g.legend text,
+.js-plotly-plot text.legendtext,
+.js-plotly-plot .g-gtitle,
+.js-plotly-plot .g-xtitle,
+.js-plotly-plot .g-ytitle,
+.js-plotly-plot text {
+    fill: #000000 !important;
+    color: #000000 !important;
+    font-weight: 800 !important;
+    opacity: 1 !important;
+}
+
+/* ── Dividers ─────────────────────────────────────────────── */
+hr {
+    border-color: var(--border-strong) !important;
+    border-width: 2px !important;
+    margin: 1.8rem 0 !important;
+}
+
+/* ── Plotly Charts Container ──────────────────────────────── */
+.js-plotly-plot {
+    border-radius: var(--radius-card) !important;
+    overflow: hidden !important;
+    box-shadow: var(--shadow-card) !important;
+    border: 2px solid var(--border-strong) !important;
+    background: #FFFFFF !important;
+}

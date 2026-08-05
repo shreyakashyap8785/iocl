@@ -1,0 +1,8 @@
+Model,Accuracy,Precision,Recall,F1_Macro,ROC_AUC,Is_Best
+Logistic Regression,0.9898,0.9898,0.9898,0.9898,0.9998,
+Random Forest,1.0,1.0,1.0,1.0,1.0,*
+Gradient Boosting,1.0,1.0,1.0,1.0,1.0,
+XGBoost,1.0,1.0,1.0,1.0,1.0,
+LightGBM,1.0,1.0,1.0,1.0,1.0,
+SVM,0.9556,0.9566,0.9555,0.9556,0.9962,
+KNN,0.9078,0.9111,0.9077,0.9081,0.9824,
